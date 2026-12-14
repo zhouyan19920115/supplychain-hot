@@ -1,5 +1,5 @@
 {
-  "$comment": "示范信源：首次启动时导入（scripts/seed.ts），已存在的不会被覆盖。之后在后台「信源」里新建、修改和暂停。字段说明见 docs/customize.md。2026-12-14 信源实测修复：替换 6 个失效 feed 地址（Amazon/SAP/Supply Chain Dive/JOC/SCMR/WTO），移除 6 个无公开 RSS 的信源（Maersk/Glencore/BHP/Rio Tinto/IoT World/OECD），新增 gCaptain/Mining Weekly/IIoT World 替代源，全部地址经实测返回 200 且有最新条目。",
+  "$comment": "示范信源：首次启动时导入（scripts/seed.ts），已存在的不会被覆盖。之后在后台「信源」里新建、修改和暂停。字段说明见 docs/customize.md。2026-12-14 信源实测修复：替换 6 个失效 feed 地址（Amazon/SAP/Supply Chain Dive/JOC/SCMR/WTO），移除 6 个无公开 RSS 的信源（Maersk/Glencore/BHP/Rio Tinto/IoT World/OECD），新增 gCaptain/Mining Weekly/IIoT World 替代源，全部地址经实测返回 200 且有最新条目。 2026-12-14 新增 6 个出口管制/制裁/贸易类官方信源（USTR、欧盟 DG Trade、Federal Register BIS/OFAC/Entity List、英国 OFSI），全部实测 200。注意 USTR feed 首条为 2009 年置顶旧文，需按日期过滤。",
   "sources": [
     {
       "id": "rss-amazon-supply-chain",
@@ -206,6 +206,139 @@
       "tags": [
         "媒体",
         "数字化"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-ustr",
+      "name": "USTR 美国贸易代表办公室",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://ustr.gov/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方",
+        "贸易政策",
+        "关税",
+        "301调查"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-eu-dg-trade",
+      "name": "欧盟委员会贸易总司 DG Trade",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://policy.trade.ec.europa.eu/node/2/rss_en",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方",
+        "贸易政策",
+        "贸易救济"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-fr-bis",
+      "name": "Federal Register — BIS 出口管制",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&order=newest",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方",
+        "出口管制",
+        "实体清单"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-fr-ofac",
+      "name": "Federal Register — OFAC 制裁",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=foreign-assets-control-office&order=newest",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方",
+        "制裁",
+        "SDN"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-fr-entity-list",
+      "name": "Federal Register — Entity List 实体清单",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22Entity+List%22&order=newest",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方",
+        "出口管制",
+        "实体清单",
+        "禁入目录"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-uk-ofsi",
+      "name": "英国 OFSI 金融制裁",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation.atom",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方",
+        "制裁"
       ],
       "site_fulltext": false,
       "syndicate_fulltext": false
