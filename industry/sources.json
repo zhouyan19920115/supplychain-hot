@@ -1,0 +1,239 @@
+{
+  "$comment": "示范信源：首次启动时导入（scripts/seed.ts），已存在的不会被覆盖。之后在后台「信源」里新建、修改和暂停。字段说明见 docs/customize.md。这些是公开可得的 RSS 示范，你自己的信源在后台慢慢加。",
+  "sources": [
+    {
+      "id": "rss-maersk-news",
+      "name": "Maersk News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.maersk.com/news/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "maersk",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": ["官方", "航运"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-glencore-news",
+      "name": "Glencore News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.glencore.com/media/news/rss",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "glencore",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": ["官方", "大宗商品"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-bhp-news",
+      "name": "BHP News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.bhp.com/news/rss",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "bhp",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": ["官方", "矿业"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-rio-tinto-news",
+      "name": "Rio Tinto News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.riotinto.com/news/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "rio-tinto",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": ["官方", "矿业"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-amazon-supply-chain",
+      "name": "Amazon Supply Chain",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.aboutamazon.com/news/supply-chain/rss",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "amazon",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": ["官方", "电商物流"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sap-blog",
+      "name": "SAP Supply Chain",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.sap.com/products/supply-chain-management.html.feed",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "sap",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": ["官方", "数字化采购"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-supply-chain-dive",
+      "name": "Supply Chain Dive",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.supplychaindive.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": ["媒体"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-freight-waves",
+      "name": "FreightWaves",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.freightwaves.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": ["媒体", "物流"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-joc",
+      "name": "Journal of Commerce",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.joc.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": ["媒体", "航运"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-supply-chain-management-review",
+      "name": "Supply Chain Management Review",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.scmr.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": ["媒体"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-iot-world-supply-chain",
+      "name": "IoT World · Supply Chain",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.iotworld.com/category/supply-chain/rss/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": ["媒体", "数字化"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-wto-news",
+      "name": "WTO News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.wto.org/english/news_e/news_e.xml",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": ["机构", "政策"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-oecd-trade",
+      "name": "OECD Trade",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.oecd.org/trade/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": ["机构", "政策"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "groups": [
+    {
+      "key": "company",
+      "name": "重点企业与平台",
+      "blurb": "追踪航运、大宗商品、科技供应链、电商物流等领域的重点企业动向"
+    },
+    {
+      "key": "commodity",
+      "name": "大宗商品品种",
+      "blurb": "按品种深挖价格、库存、产能与供需变化：铁矿石、原油、粮食、稀土……"
+    },
+    {
+      "key": "chain-stage",
+      "name": "行业环节",
+      "blurb": "按供应链环节看：原材料、制造、物流航运、分销渠道"
+    },
+    {
+      "key": "dimension",
+      "name": "关注维度",
+      "blurb": "按关注方向看：数字化采购、供应链金融、ESG、政策法规"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "maersk",
+      "name": "马士基 Maersk",
+      "group": "company",
+      "entityId": "maersk",
+      "definition": "马士基集团的运力调整、航线变化、绿色航运投资、并购合作与财报。"
+    },
+    {
+      "slug": "msc",
+      "name": "MSC 地中海航运",
+      "group": "company",
+      "entityId": "msc",
+      "definition": "MSC 的船队扩张、全球航线网络、港口投资与战略动向。"
+    },
+    {
+      "slug": "cosco",
+      "name": "中远海运",
+      "group": "company",
+      "entityId": "cosco",
+      "definition": "中远海运的船队规模、港口布局、战略重组与国际合作。"
+    },
+    {
+      "slug": "glencore",
+      "name": "嘉能可 Glencore",
+      "group": "company",
+      "entityId": "glencore",
+      "definition": "嘉能可的大宗商品交易、矿山投资、能源转型与合规动态。"
+    },
+    {
+      "slug": "bhp",
+      "name": "必和必拓 BHP",
+      "group": "company",
+      "entityId": "bhp",
+      "definition": "BHP 的铁矿石、铜矿、能源业务调整，以及绿氢与低碳转型投资。"
+    },
+    {
+      "slug": "rio-tinto",
+      "name": "力拓 Rio Tinto",
+      "group": "company",
+      "entityId": "rio-tinto",
+      "definition": "力拓的铁矿石、铝业、铜矿扩张，以及矿山自动化与碳减排举措。"
+    },
+    {
+      "slug": "coofco",
+      "name": "中粮 COFCO",
+      "group": "company",
+      "entityId": "cofco",
+      "definition": "中粮集团的粮食进口、国内保供、海外农场投资与食品供应链动态。"
+    },
+    {
+      "slug": "tsmc",
+      "name": "台积电 TSMC",
+      "group": "company",
+      "entityId": "tsmc",
+      "definition": "台积电的晶圆产能扩张、海外建厂、先进制程进展与供应链风险。"
+    },
+    {
+      "slug": "amazon",
+      "name": "亚马逊 Amazon",
+      "group": "company",
+      "entityId": "amazon",
+      "definition": "亚马逊全球物流网络、仓储自动化、FBA 政策调整与跨境电商供应链变化。"
+    },
+    {
+      "slug": "jd",
+      "name": "京东",
+      "group": "company",
+      "entityId": "jd",
+      "definition": "京东物流的仓储配送网络、供应链服务开放、自动驾驶与绿色物流探索。"
+    },
+    {
+      "slug": "iron-ore",
+      "name": "铁矿石",
+      "group": "commodity",
+      "definition": "铁矿石现货与期货价格、港口库存、钢厂采购节奏、四大矿山产量与发运量。"
+    },
+    {
+      "slug": "copper",
+      "name": "铜",
+      "group": "commodity",
+      "definition": "LME 与上期所铜价、库存变化、铜矿停产/扩张、新能源需求拉动。"
+    },
+    {
+      "slug": "aluminum",
+      "name": "铝",
+      "group": "commodity",
+      "definition": "铝价、电解铝产能与能耗政策、氧化铝供应、铝锭库存变化。"
+    },
+    {
+      "slug": "crude-oil",
+      "name": "原油",
+      "group": "commodity",
+      "definition": "WTI 与布伦特原油价格、OPEC+ 产量决策、战略储备、炼厂开工率。"
+    },
+    {
+      "slug": "natural-gas",
+      "name": "天然气",
+      "group": "commodity",
+      "definition": "全球天然气价格、LNG 贸易、管道输送、储气与供暖季供需。"
+    },
+    {
+      "slug": "coal",
+      "name": "煤炭",
+      "group": "commodity",
+      "definition": "动力煤与焦煤价格、港口库存、电厂采购政策、进口限制。"
+    },
+    {
+      "slug": "grain",
+      "name": "粮食",
+      "group": "commodity",
+      "definition": "小麦、玉米、大豆、稻米等主粮的国际价格、USDA 报告、进口政策、全球库存。"
+    },
+    {
+      "slug": "lithium",
+      "name": "锂",
+      "group": "commodity",
+      "definition": "碳酸锂、氢氧化锂价格走势，锂矿产能扩张，盐湖提锂进展，动力电池需求。"
+    },
+    {
+      "slug": "rare-earth",
+      "name": "稀土",
+      "group": "commodity",
+      "definition": "稀土价格、出口管制、分离产能、永磁材料需求、替代材料进展。"
+    },
+    {
+      "slug": "chemicals",
+      "name": "化工原料",
+      "group": "commodity",
+      "definition": "主要化工品（乙烯、PX、PTA、甲醇等）的价格、产能、装置检修与进出口政策。"
+    },
+    {
+      "slug": "raw-materials-stage",
+      "name": "原材料环节",
+      "group": "chain-stage",
+      "definition": "各类大宗商品与工业原料的开采、供应、贸易与价格动态。"
+    },
+    {
+      "slug": "manufacturing-stage",
+      "name": "生产制造环节",
+      "group": "chain-stage",
+      "definition": "工厂产线、产能、制造技术、工艺升级与 OEM/ODM 合作动态。"
+    },
+    {
+      "slug": "shipping-stage",
+      "name": "物流航运环节",
+      "group": "chain-stage",
+      "definition": "海运、陆运、空运、港口与仓储的运力、价格、拥堵与航线变化。"
+    },
+    {
+      "slug": "distribution-stage",
+      "name": "分销渠道环节",
+      "group": "chain-stage",
+      "definition": "批发、经销、B2B 电商平台与产业互联网的渠道变化与数字化。"
+    },
+    {
+      "slug": "digital-procurement",
+      "name": "数字化采购",
+      "group": "dimension",
+      "definition": "S2P/SRM 系统、AI 采购、供应链管理软件、区块链溯源、IoT 监控平台。"
+    },
+    {
+      "slug": "supply-chain-finance",
+      "name": "供应链金融",
+      "group": "dimension",
+      "definition": "保理、订单融资、仓单质押、供应链金融平台、支付结算与贸易金融政策。"
+    },
+    {
+      "slug": "esg-supply-chain",
+      "name": "ESG 与绿色供应链",
+      "group": "dimension",
+      "definition": "碳排、绿色供应链、环保合规、劳工标准、产品安全与可持续发展。"
+    },
+    {
+      "slug": "trade-policy",
+      "name": "贸易政策",
+      "group": "dimension",
+      "definition": "关税调整、进出口管制、贸易战、制裁、自贸协定、出口管制与国产替代。"
+    },
+    {
+      "slug": "supply-chain-risk",
+      "name": "供应链风险",
+      "group": "dimension",
+      "definition": "地缘政治、自然灾害、疫情、港口拥堵、合规调查、召回与应急事件。"
+    },
+    {
+      "slug": "reshoring",
+      "name": "供应链重构",
+      "group": "dimension",
+      "definition": "产能出海、近岸外包、近岸采购、国产替代、区域供应链联盟与多元化布局。"
+    }
+  ]
+}
